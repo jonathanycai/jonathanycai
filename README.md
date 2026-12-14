@@ -1,7 +1,8 @@
 ## hi, i'm jonathan cai
 
 `> status`  
-incoming @ tesla / fleetnet  
+incoming @ stripe (s27)
+incoming @ tesla / fleetnet (w27)
 organizing hackathons @ [nwplus](https://www.nwplus.io/)  
 prev @ aws (s26), sap (f25)
 
